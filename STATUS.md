@@ -1,3 +1,8 @@
+## 29.12.2026: Anmelden und Netzausfall ohne Datenverlust
+- Erstes Anmelden mit Code fragt nach, wenn auf dem Gerät schon eigene Daten liegen; dann wird zusammengeführt. Warum: sie wurden still ersetzt.
+- Bricht beim ersten Erstellen das Netz weg, bleiben die Daten als ungesendet gemerkt. Warum: Abmelden konnte sie löschen.
+- Geprüft in headless Chrome mit nachgebauter Datenbank und erfundenen Daten. Nicht geprüft: iPhone.
+
 ## 29.12.2026: Design-Runde (v17)
 - Start zeigt oben „x Sachen offen“ mit Namen, sonst „Alles festgehalten“ mit gezeichnetem Haken; beim Abhaken fliegt ein Punkt dorthin. Warum: Offenes sofort sehen, Geschafftes feiern.
 - Bunte Kartenkanten weg, das Schild sagt es in Worten. Warum: ruhiger und auch ohne Farbe verständlich.
